@@ -2,7 +2,7 @@ from flask import Flask, render_template, request, jsonify
 import requests
 from config import BACKEND_URL, FLASK_PORT, DEBUG
 
-app = Flask(__name__)
+app = Flask(__name__) 
 
 
 @app.route('/')
